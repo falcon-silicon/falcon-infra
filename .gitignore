@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# EDA & Simulation Artifacts
+sim_build/
+results.xml
+*.vcd
+*.fst
+*.ghw
+work/
+obj_dir/
+*.log
+*.rpt
+*.gds
+*.def
+
+# Local secrets & environment
+.env
